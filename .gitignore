@@ -1,0 +1,30 @@
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Dados gerados pelo pipeline (Bronze, Silver, Gold)
+data/
+*.csv
+*.parquet
+*.json
+
+# Python e cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+
+# Editor / Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
